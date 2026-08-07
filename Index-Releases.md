@@ -1,0 +1,10 @@
+# Releases
+
+_What shipped, with the frozen evidence for each release. Generated; do not edit._
+
+## v0.4.0 — 2026-08-06
+
+- Design: [[Code-Walkthrough-2026-08-06_v0.4.0-release]]
+- Design: [[Design-Doc-2026-08-06_v0.4.0-release]]
+- Roadmap snapshot: [[Roadmap-2026-08-06_v0.4.0-release]]
+
